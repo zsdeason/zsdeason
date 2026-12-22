@@ -19,4 +19,4 @@ A menu-bar system monitor with a procedural renderer. A command-line tool can re
 
 ## How I work
 
-I use AI coding tools for implementation, tests and documentation. I direct the projects and choose what to ship. Each repository includes a way to reproduce a result locally, along with the limits of the example.
+I direct the projects and choose what to ship. Each repository includes a way to reproduce a result locally, along with the limits of the example.
