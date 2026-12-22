@@ -4,7 +4,7 @@ I fix Minecraft servers, sort out messy data and build small tools that each do 
 
 **Open to remote work in software QA, AI evaluation and data quality, and to small fix-it jobs on websites and Minecraft servers.**
 
-## Try this one
+## Try these
 
 [![Part of a Server Checkup report: missing plugins, lag on a timer and a script that saves data under player names](https://raw.githubusercontent.com/zsdeason/forge-qa/main/server-checkup/docs/report.svg)](https://zsdeason.github.io/forge-qa/server-checkup/)
 
@@ -12,10 +12,16 @@ I fix Minecraft servers, sort out messy data and build small tools that each do 
 
 Most of a server log is noise. Drop in your logs, configs or Skript files and this finds the lines that matter, says what to do about them, and tells you which scary ones to ignore. [Code and tests](https://github.com/zsdeason/forge-qa/tree/main/server-checkup)
 
+[![A small apartment house at night with six of its seventeen windows lit. Below it is one homework step with six minutes left.](https://raw.githubusercontent.com/zsdeason/forge-qa/main/lights-on/docs/lights.svg)](https://zsdeason.github.io/forge-qa/lights-on/)
+
+**[Lights On](https://zsdeason.github.io/forge-qa/lights-on/)** · runs in your browser, nothing uploaded
+
+"Write your essay" is hard to start. "Read the question twice" isn't. Say what the homework is and this cuts it into steps of ten minutes or less. Every step you finish turns on a light. [Code and tests](https://github.com/zsdeason/forge-qa/tree/main/lights-on)
+
 ## What I can help with
 
 - **Minecraft servers:** plugin errors, broken configs, Skript and lag. I did this as head admin of a server.
-- **Data and websites:** spreadsheets that don't add up, [dead links](https://github.com/zsdeason/forge-qa/tree/main/link-check), forms and calculators, small fixes.
+- **Data and websites:** spreadsheets that don't add up, [dead links](https://github.com/zsdeason/forge-qa/tree/main/link-check), forms and calculators, [pages like this one](https://zsdeason.github.io/forge-qa/lights-on/), small fixes.
 - **Testing:** finding the case nobody tried, then writing it down so you can see it break too.
 
 ## More work
