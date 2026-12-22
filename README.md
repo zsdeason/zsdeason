@@ -15,7 +15,7 @@ Most of a server log is noise. Drop in your logs, configs or Skript files and th
 ## What I can help with
 
 - **Minecraft servers:** plugin errors, broken configs, Skript and lag. I did this as head admin of a server.
-- **Data and websites:** spreadsheets that don't add up, dead links, forms and calculators, small fixes.
+- **Data and websites:** spreadsheets that don't add up, [dead links](https://github.com/zsdeason/forge-qa/tree/main/link-check), forms and calculators, small fixes.
 - **Testing:** finding the case nobody tried, then writing it down so you can see it break too.
 
 ## More work
@@ -24,6 +24,7 @@ Most of a server log is noise. Drop in your logs, configs or Skript files and th
 
 | Project | The question it answers | Start here |
 | --- | --- | --- |
+| [Link check](https://github.com/zsdeason/forge-qa/tree/main/link-check) · Python | Which links on my site are dead, and which page do I fix? | [A sample report](https://github.com/zsdeason/forge-qa/tree/main/link-check#readme) |
 | [Tachyon](https://github.com/zsdeason/Tachyon) · Swift, Metal | What is my Mac busy with right now? | [How it draws that picture](https://github.com/zsdeason/Tachyon/tree/main/Sources/TachyonFrameDump) |
 | [AstraCards](https://github.com/zsdeason/AstraCards) · Swift | If I undo an answer and restart the app, which decision survives? | [Journal and undo tests](https://github.com/zsdeason/AstraCards/blob/main/Tests/AstraCardsTests/BridgeTests.swift) |
 | [Field Lab](https://github.com/zsdeason/field-lab) · Python | Can an interrupted inventory transfer lose an item? | [8,000 simulated interruptions](https://github.com/zsdeason/field-lab/blob/main/tests/test_inventory.py) |
